@@ -1,11 +1,30 @@
 {
   "name": "pick-color-hex",
   "version": "1.0.0",
-  "description": "Get Colors",
+  "description": "Get Hex and RGB Colors",
   "main": "index.js",
   "scripts": {
-    "test": "node __test__.js"
+    "test": "node __test__.js",
+    "release:patch": "npm version patch && npm publish",
+    "release:minor": "npm version minor && npm publish",
+    "release:major": "npm version major && npm publish"
   },
   "author": "Eka",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": [
+    "color",
+    "hex",
+    "rgb",
+    "colors picker",
+    "hex colors",
+    "rgb colors"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ekaone/pick-color-hex.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ekaone/pick-color-hex/issues"
+  },
+  "homepage": "https://github.com/ekaone/pick-color-hex#readme"
 }
