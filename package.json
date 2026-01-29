@@ -1,6 +1,6 @@
 {
-  "name": "pick-color",
-  "version": "0.1.0",
+  "name": "pick-color-hex",
+  "version": "1.0.0",
   "description": "Get Colors",
   "main": "index.js",
   "scripts": {
